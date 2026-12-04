@@ -16,6 +16,8 @@
       m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0];k.async=1;k.src=r;a.parentNode.insertBefore(k,a)})
       (window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=' + METRIKA_ID, 'ym');
     window.ym(Number(METRIKA_ID), 'init', { ssr:true, clickmap:true, referrer:document.referrer, url:location.href, accurateTrackBounce:true, trackLinks:true });
+    /* Callibri: подменные номера (коллтрекинг), 04.12.2026; грузится вместе с Метрикой и по тем же правилам согласия */
+    var c = document.createElement('script'); c.src = 'https://cdn.callibri.ru/callibri.js'; c.charset = 'utf-8'; c.defer = true; document.body.appendChild(c);
   }
   /* цели: только при согласии и загруженной Метрике */
   /* Система целей (19.10.2026): обращения (+ общая цель contact), намерение, вовлечённость — см. журнал клиента */
